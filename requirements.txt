@@ -1,0 +1,10 @@
+# Versions the project was run with (Python 3.12).
+numpy==2.4.6
+pandas==3.1.1
+scipy==1.18.1
+scikit-learn==1.9.1
+faiss-cpu==1.15.1
+matplotlib==3.11.2
+igraph==1.0.0
+pyarrow==26.0.1
+anndata==0.13.4

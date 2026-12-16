@@ -1,0 +1,14 @@
+# Allow-list: ignore everything in the project folder, then name what is published.
+# The data (explore/), the cache, papers, notebooks and project notes stay local.
+/*
+!/agea/
+!/tests/
+!/README.md
+!/requirements.txt
+!/.gitignore
+
+# Never published, wherever they appear
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
