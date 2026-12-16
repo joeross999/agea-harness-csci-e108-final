@@ -1,12 +1,10 @@
 # agea: helper library for "AGEA at Scale"
 
-Code behind the final project report for CSCI E-108 (Harvard Extension School, Fall 2026).
-The project measures what approximate nearest-neighbour search and compression cost on the
-Allen mouse-brain ISH atlas (the data behind AGEA), then applies selected indexes and graph
-clustering to the MERFISH whole-brain cell atlas.
+Code behind the final project report for CSCI E-108 (Harvard Extension School, Fall 2026). The project measures what approximate nearest-neighbour search and compression cost on the Allen mouse-brain ISH atlas (the data behind AGEA), then applies selected indexes and graph clustering to the MERFISH whole-brain cell atlas.
 
-The report notebook imports this package for loading, cleaning, benchmarking, clustering and
-figures. The analysis and all of the report's text are in the notebook, not here.
+The report notebook imports this package for loading, cleaning, benchmarking, clustering and figures. The analysis and all of the report's text are in the notebook, not here.
+
+> Report will be published after it is graded for the class
 
 This library was written with AI assistance under the author's direction, as disclosed in the report.
 
@@ -35,8 +33,7 @@ This library was written with AI assistance under the author's direction, as dis
 | `progress` | `agea.show_progress()` switches progress lines on |
 | `build` | `python -m agea.build` builds and checks every cached ISH artifact |
 
-Docstrings cite decision numbers (for example D79 or M12). These refer to the project's
-decision log, which is not part of this repository.
+Docstrings cite decision numbers (for example D79 or M12). These refer to the project's decision log, which is not part of this repository.
 
 ## Setup
 
@@ -51,15 +48,8 @@ Nothing is stored in this repository. The package expects two folders beside `ag
     explore/    raw inputs, only ever read
     cache/      derived files, written by the package
 
-- **ISH.** When the raw files are missing, the loader downloads the experiment list, each
-  experiment's expression grid, the annotation volume and the structure tree from the Allen
-  Brain Atlas API, and saves them under `explore/`.
-- **MERFISH.** Not downloaded. It needs the expression matrix `C57BL6J-638850-raw.h5ad` from
-  the Allen Brain Cell Atlas under
-  `explore/data/abc_atlas/expression_matrices/MERFISH-C57BL6J-638850/20230830/`, and a table of
-  cells with atlas coordinates and labels at `explore/out_merfish/cells_grid.parquet`. That
-  table was built during the project's exploration stage from the Allen cell metadata; this
-  library does not build it.
+- **ISH.** When the raw files are missing, the loader downloads the experiment list, each experiment's expression grid, the annotation volume and the structure tree from the Allen Brain Atlas API, and saves them under `explore/`.
+- **MERFISH.** Not downloaded. It needs the expression matrix `C57BL6J-638850-raw.h5ad` from the Allen Brain Cell Atlas under `explore/data/abc_atlas/expression_matrices/MERFISH-C57BL6J-638850/20230830/`, and a table of cells with atlas coordinates and labels at `explore/out_merfish/cells_grid.parquet`. That table was built during the project's exploration stage from the Allen cell metadata; this library does not build it.
 
 ## Use
 
